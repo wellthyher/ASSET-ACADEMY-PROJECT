@@ -1,0 +1,26 @@
+{
+{
+    "name":"Kenya Wallace",
+    "age":41,
+    "isMember": true,
+    "location": "Downtown Fitness Club",
+    "phoneNumber": null,
+    "isTraining": false
+}
+
+{
+    "productname": "Focus Builder: Guided Journal",
+    "price": 14.99,
+    "available": true,
+    "buyerLimit": null,
+    "currency": "USD"
+}
+
+{
+    "submittedBy": "Leslie Harper",
+    "rating":5,
+    "recommends":true,
+    "mobileSubmission": false,
+    "comments":null
+}
+}
